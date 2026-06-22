@@ -1,0 +1,701 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A0000012C00200100000001 /* LaboApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00100100000001 /* LaboApp.swift */; };
+		0A0000012C00200200000001 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00100200000001 /* HomeView.swift */; };
+		0A0000012C00200300000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00100300000001 /* Assets.xcassets */; };
+		0A0000012C00200400000001 /* Preview Content/Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00100500000001 /* Preview Content/Preview Assets.xcassets */; };
+		0A0000012C00200500000001 /* LocalModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00100700000001 /* LocalModels.swift */; };
+		0A0000012C00200600000001 /* AIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00100800000001 /* AIClient.swift */; };
+		0A0000012C00200700000001 /* XFYunSpeechRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00100900000001 /* XFYunSpeechRecognizer.swift */; };
+		0A0000012C00200D00000001 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101000000001 /* AppSettings.swift */; };
+		0A0000012C00200E00000001 /* AIIntentClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101100000001 /* AIIntentClassifier.swift */; };
+		0A0000012C00200F00000001 /* ChatAttachmentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101200000001 /* ChatAttachmentStore.swift */; };
+		0A0000012C00201000000001 /* TodoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101300000001 /* TodoService.swift */; };
+		0A0000012C00201100000001 /* ChatService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101400000001 /* ChatService.swift */; };
+		0A0000012C00201400000001 /* SettingsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101700000001 /* SettingsViews.swift */; };
+		0A0000012C00201500000001 /* ChatViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101800000001 /* ChatViews.swift */; };
+		0A0000012C00201600000001 /* ChatDateFormatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101900000001 /* ChatDateFormatters.swift */; };
+		0A0000012C00201700000001 /* SharedUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101A00000001 /* SharedUI.swift */; };
+		0A0000012C00201800000001 /* DiaryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101B00000001 /* DiaryStore.swift */; };
+		0A0000012C00201900000001 /* DiaryFeatureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101C00000001 /* DiaryFeatureView.swift */; };
+		0A0000012C00201A00000001 /* DiaryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101D00000001 /* DiaryListView.swift */; };
+		0A0000012C00201B00000001 /* DiaryCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101E00000001 /* DiaryCalendarView.swift */; };
+		0A0000012C00201C00000001 /* DiaryEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00101F00000001 /* DiaryEditorView.swift */; };
+		0A0000012C00201D00000001 /* DiaryImageViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102000000001 /* DiaryImageViews.swift */; };
+		0A0000012C00201E00000001 /* TodoInboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102100000001 /* TodoInboxView.swift */; };
+		0A0000012C00201F00000001 /* TodoEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102200000001 /* TodoEditorView.swift */; };
+		0A0000012C00202000000001 /* TodoSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102300000001 /* TodoSupport.swift */; };
+		0A0000012C00202100000001 /* TodoRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102400000001 /* TodoRow.swift */; };
+		0A0000012C00202200000001 /* CallLogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102500000001 /* CallLogStore.swift */; };
+		0A0000012C00202300000001 /* ImageProcessing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102600000001 /* ImageProcessing.swift */; };
+		0A0000012C00202400000001 /* ChatTextFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102700000001 /* ChatTextFormatter.swift */; };
+		0A0000012C00202500000001 /* AssistantTextFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102800000001 /* AssistantTextFormatterTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0A0000012C00300400000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0A0000012C00500200000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0A0000012C00500100000001;
+			remoteInfo = Labo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0A0000012C00100100000001 /* LaboApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaboApp.swift; sourceTree = "<group>"; };
+		0A0000012C00100200000001 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		0A0000012C00100300000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0A0000012C00100400000001 /* Preview Content */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "Preview Content"; sourceTree = "<group>"; };
+		0A0000012C00100500000001 /* Preview Content/Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Content/Preview Assets.xcassets"; sourceTree = "<group>"; };
+		0A0000012C00100600000001 /* Labo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Labo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A0000012C00100700000001 /* LocalModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Models/LocalModels.swift; sourceTree = "<group>"; };
+		0A0000012C00100800000001 /* AIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/AI/AIClient.swift; sourceTree = "<group>"; };
+		0A0000012C00100900000001 /* XFYunSpeechRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Speech/XFYunSpeechRecognizer.swift; sourceTree = "<group>"; };
+		0A0000012C00101000000001 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/AppSettings.swift; sourceTree = "<group>"; };
+		0A0000012C00101100000001 /* AIIntentClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/AI/AIIntentClassifier.swift; sourceTree = "<group>"; };
+		0A0000012C00101200000001 /* ChatAttachmentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Storage/ChatAttachmentStore.swift; sourceTree = "<group>"; };
+		0A0000012C00101300000001 /* TodoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Todo/TodoService.swift; sourceTree = "<group>"; };
+		0A0000012C00101400000001 /* ChatService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Chat/ChatService.swift; sourceTree = "<group>"; };
+		0A0000012C00101700000001 /* SettingsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Settings/SettingsViews.swift; sourceTree = "<group>"; };
+		0A0000012C00101800000001 /* ChatViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Chat/ChatViews.swift; sourceTree = "<group>"; };
+		0A0000012C00101900000001 /* ChatDateFormatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Formatting/ChatDateFormatters.swift; sourceTree = "<group>"; };
+		0A0000012C00101A00000001 /* SharedUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/UI/SharedUI.swift; sourceTree = "<group>"; };
+		0A0000012C00101B00000001 /* DiaryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Journal/DiaryStore.swift; sourceTree = "<group>"; };
+		0A0000012C00101C00000001 /* DiaryFeatureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Journal/DiaryFeatureView.swift; sourceTree = "<group>"; };
+		0A0000012C00101D00000001 /* DiaryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Journal/DiaryListView.swift; sourceTree = "<group>"; };
+		0A0000012C00101E00000001 /* DiaryCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Journal/DiaryCalendarView.swift; sourceTree = "<group>"; };
+		0A0000012C00101F00000001 /* DiaryEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Journal/DiaryEditorView.swift; sourceTree = "<group>"; };
+		0A0000012C00102000000001 /* DiaryImageViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Journal/DiaryImageViews.swift; sourceTree = "<group>"; };
+		0A0000012C00102100000001 /* TodoInboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Todo/TodoInboxView.swift; sourceTree = "<group>"; };
+		0A0000012C00102200000001 /* TodoEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Todo/TodoEditorView.swift; sourceTree = "<group>"; };
+		0A0000012C00102300000001 /* TodoSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Todo/TodoSupport.swift; sourceTree = "<group>"; };
+		0A0000012C00102400000001 /* TodoRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Todo/TodoRow.swift; sourceTree = "<group>"; };
+		0A0000012C00102500000001 /* CallLogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Storage/CallLogStore.swift; sourceTree = "<group>"; };
+		0A0000012C00102600000001 /* ImageProcessing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Storage/ImageProcessing.swift; sourceTree = "<group>"; };
+		0A0000012C00102700000001 /* ChatTextFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Formatting/ChatTextFormatter.swift; sourceTree = "<group>"; };
+		0A0000012C00102800000001 /* AssistantTextFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantTextFormatterTests.swift; sourceTree = "<group>"; };
+		0A0000012C00102900000001 /* LaboTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LaboTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0A0000012C00300100000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0A0000012C00300500000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A0000012C00400100000001 = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00400200000001 /* Labo */,
+				0A0000012C00401D00000001 /* LaboTests */,
+				0A0000012C00400300000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0A0000012C00400200000001 /* Labo */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00100100000001 /* LaboApp.swift */,
+				0A0000012C00100200000001 /* HomeView.swift */,
+				0A0000012C00401000000001 /* App */,
+				0A0000012C00401100000001 /* Core */,
+				0A0000012C00401800000001 /* Features */,
+				0A0000012C00100300000001 /* Assets.xcassets */,
+				0A0000012C00100400000001 /* Preview Content */,
+				0A0000012C00100500000001 /* Preview Content/Preview Assets.xcassets */,
+			);
+			path = Labo;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00101000000001 /* AppSettings.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401100000001 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00401200000001 /* AI */,
+				0A0000012C00401300000001 /* Formatting */,
+				0A0000012C00401400000001 /* Models */,
+				0A0000012C00401500000001 /* Speech */,
+				0A0000012C00401600000001 /* Storage */,
+				0A0000012C00401700000001 /* UI */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401200000001 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00100800000001 /* AIClient.swift */,
+				0A0000012C00101100000001 /* AIIntentClassifier.swift */,
+			);
+			name = AI;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401300000001 /* Formatting */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00101900000001 /* ChatDateFormatters.swift */,
+				0A0000012C00102700000001 /* ChatTextFormatter.swift */,
+			);
+			name = Formatting;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401400000001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00100700000001 /* LocalModels.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401500000001 /* Speech */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00100900000001 /* XFYunSpeechRecognizer.swift */,
+			);
+			name = Speech;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401600000001 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00101200000001 /* ChatAttachmentStore.swift */,
+				0A0000012C00102500000001 /* CallLogStore.swift */,
+				0A0000012C00102600000001 /* ImageProcessing.swift */,
+			);
+			name = Storage;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401700000001 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00101A00000001 /* SharedUI.swift */,
+			);
+			name = UI;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401800000001 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00401900000001 /* Chat */,
+				0A0000012C00401A00000001 /* Journal */,
+				0A0000012C00401B00000001 /* Settings */,
+				0A0000012C00401C00000001 /* Todo */,
+			);
+			name = Features;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401900000001 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00101400000001 /* ChatService.swift */,
+				0A0000012C00101800000001 /* ChatViews.swift */,
+			);
+			name = Chat;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401A00000001 /* Journal */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00101B00000001 /* DiaryStore.swift */,
+				0A0000012C00101C00000001 /* DiaryFeatureView.swift */,
+				0A0000012C00101D00000001 /* DiaryListView.swift */,
+				0A0000012C00101E00000001 /* DiaryCalendarView.swift */,
+				0A0000012C00101F00000001 /* DiaryEditorView.swift */,
+				0A0000012C00102000000001 /* DiaryImageViews.swift */,
+			);
+			name = Journal;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401B00000001 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00101700000001 /* SettingsViews.swift */,
+			);
+			name = Settings;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401C00000001 /* Todo */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00101300000001 /* TodoService.swift */,
+				0A0000012C00102100000001 /* TodoInboxView.swift */,
+				0A0000012C00102200000001 /* TodoEditorView.swift */,
+				0A0000012C00102300000001 /* TodoSupport.swift */,
+				0A0000012C00102400000001 /* TodoRow.swift */,
+			);
+			name = Todo;
+			sourceTree = "<group>";
+		};
+		0A0000012C00400300000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00100600000001 /* Labo.app */,
+				0A0000012C00102900000001 /* LaboTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0A0000012C00401D00000001 /* LaboTests */ = {
+			isa = PBXGroup;
+			children = (
+				0A0000012C00102800000001 /* AssistantTextFormatterTests.swift */,
+			);
+			path = LaboTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A0000012C00500100000001 /* Labo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A0000012C00600200000001 /* Build configuration list for PBXNativeTarget "Labo" */;
+			buildPhases = (
+				0A0000012C00300200000001 /* Sources */,
+				0A0000012C00300100000001 /* Frameworks */,
+				0A0000012C00300300000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Labo;
+			productName = Labo;
+			productReference = 0A0000012C00100600000001 /* Labo.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0A0000012C00500300000001 /* LaboTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A0000012C00600700000001 /* Build configuration list for PBXNativeTarget "LaboTests" */;
+			buildPhases = (
+				0A0000012C00300600000001 /* Sources */,
+				0A0000012C00300500000001 /* Frameworks */,
+				0A0000012C00300700000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0A0000012C00300800000001 /* PBXTargetDependency */,
+			);
+			name = LaboTests;
+			productName = LaboTests;
+			productReference = 0A0000012C00102900000001 /* LaboTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0A0000012C00500200000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					0A0000012C00500100000001 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					0A0000012C00500300000001 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 0A0000012C00500100000001;
+					};
+				};
+			};
+			buildConfigurationList = 0A0000012C00600100000001 /* Build configuration list for PBXProject "Labo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0A0000012C00400100000001;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0A0000012C00400300000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0A0000012C00500100000001 /* Labo */,
+				0A0000012C00500300000001 /* LaboTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A0000012C00300300000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A0000012C00200300000001 /* Assets.xcassets in Resources */,
+				0A0000012C00200400000001 /* Preview Content/Preview Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0A0000012C00300700000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A0000012C00300200000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A0000012C00200100000001 /* LaboApp.swift in Sources */,
+				0A0000012C00200200000001 /* HomeView.swift in Sources */,
+				0A0000012C00200500000001 /* LocalModels.swift in Sources */,
+				0A0000012C00200600000001 /* AIClient.swift in Sources */,
+				0A0000012C00200700000001 /* XFYunSpeechRecognizer.swift in Sources */,
+				0A0000012C00200D00000001 /* AppSettings.swift in Sources */,
+				0A0000012C00200E00000001 /* AIIntentClassifier.swift in Sources */,
+				0A0000012C00200F00000001 /* ChatAttachmentStore.swift in Sources */,
+				0A0000012C00201000000001 /* TodoService.swift in Sources */,
+				0A0000012C00201100000001 /* ChatService.swift in Sources */,
+				0A0000012C00201400000001 /* SettingsViews.swift in Sources */,
+				0A0000012C00201500000001 /* ChatViews.swift in Sources */,
+				0A0000012C00201600000001 /* ChatDateFormatters.swift in Sources */,
+				0A0000012C00202400000001 /* ChatTextFormatter.swift in Sources */,
+				0A0000012C00201700000001 /* SharedUI.swift in Sources */,
+				0A0000012C00201800000001 /* DiaryStore.swift in Sources */,
+				0A0000012C00201900000001 /* DiaryFeatureView.swift in Sources */,
+				0A0000012C00201A00000001 /* DiaryListView.swift in Sources */,
+				0A0000012C00201B00000001 /* DiaryCalendarView.swift in Sources */,
+				0A0000012C00201C00000001 /* DiaryEditorView.swift in Sources */,
+				0A0000012C00201D00000001 /* DiaryImageViews.swift in Sources */,
+				0A0000012C00201E00000001 /* TodoInboxView.swift in Sources */,
+				0A0000012C00201F00000001 /* TodoEditorView.swift in Sources */,
+				0A0000012C00202000000001 /* TodoSupport.swift in Sources */,
+				0A0000012C00202100000001 /* TodoRow.swift in Sources */,
+				0A0000012C00202200000001 /* CallLogStore.swift in Sources */,
+				0A0000012C00202300000001 /* ImageProcessing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0A0000012C00300600000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A0000012C00202500000001 /* AssistantTextFormatterTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0A0000012C00300800000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0A0000012C00500100000001 /* Labo */;
+			targetProxy = 0A0000012C00300400000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A0000012C00600300000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0A0000012C00600400000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0A0000012C00600500000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Labo/Preview Content\"";
+				DEVELOPMENT_TEAM = 8RBN2924SF;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Labo;
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于拍照添加聊天附件。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于语音输入转文字。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "用于从相册选择照片添加聊天附件。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-lz",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.labo.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0A0000012C00600600000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Labo/Preview Content\"";
+				DEVELOPMENT_TEAM = 8RBN2924SF;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Labo;
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于拍照添加聊天附件。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于语音输入转文字。";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "用于从相册选择照片添加聊天附件。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-lz",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.labo.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0A0000012C00600800000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8RBN2924SF;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.labo.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Labo.app/Labo";
+			};
+			name = Debug;
+		};
+		0A0000012C00600900000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8RBN2924SF;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.labo.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Labo.app/Labo";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A0000012C00600100000001 /* Build configuration list for PBXProject "Labo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A0000012C00600300000001 /* Debug */,
+				0A0000012C00600400000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0A0000012C00600200000001 /* Build configuration list for PBXNativeTarget "Labo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A0000012C00600500000001 /* Debug */,
+				0A0000012C00600600000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0A0000012C00600700000001 /* Build configuration list for PBXNativeTarget "LaboTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A0000012C00600800000001 /* Debug */,
+				0A0000012C00600900000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0A0000012C00500200000001 /* Project object */;
+}
