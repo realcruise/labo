@@ -1,19 +1,6 @@
 import SwiftUI
 import UIKit
 
-struct SettingsGlyph: View {
-    var body: some View {
-        Canvas { context, size in
-            var path = Path()
-            path.move(to: CGPoint(x: 0, y: 1))
-            path.addLine(to: CGPoint(x: size.width, y: 1))
-            path.move(to: CGPoint(x: 0, y: size.height - 1))
-            path.addLine(to: CGPoint(x: size.width * 0.56, y: size.height - 1))
-            context.stroke(path, with: .color(.black), lineWidth: 2)
-        }
-    }
-}
-
 struct SettingsOverviewView: View {
     @AppStorage(AppSettingsKey.llmProvider) private var llmProvider = LLMProvider.openAI.rawValue
     @AppStorage(AppSettingsKey.llmAPIKey) private var llmAPIKey = ""
@@ -56,41 +43,13 @@ struct SettingsOverviewView: View {
                 loadLLMProfiles()
             }
             .sheet(isPresented: $isPromptEditorPresented) {
-                NavigationStack {
-                    ZStack(alignment: .topLeading) {
-                        if promptDraft.isEmpty {
-                            Text("输入调用大模型时一并发送的 Prompt")
-                                .font(.system(size: 15))
-                                .foregroundStyle(Color(hex: 0x9A9A9A))
-                                .padding(.horizontal, 20)
-                                .padding(.vertical, 18)
-                        }
-
-                        TextEditor(text: $promptDraft)
-                            .padding(.horizontal, 14)
-                            .padding(.vertical, 10)
-                            .scrollContentBackground(.hidden)
-                            .textInputAutocapitalization(.never)
-                            .autocorrectionDisabled()
-                    }
-                    .navigationTitle("调用 Prompt")
-                    .navigationBarTitleDisplayMode(.inline)
-                    .toolbar {
-                        ToolbarItem(placement: .topBarLeading) {
-                            Button("取消") {
-                                isPromptEditorPresented = false
-                            }
-                        }
-
-                        ToolbarItem(placement: .topBarTrailing) {
-                            Button("保存") {
-                                savePromptDraft()
-                            }
-                            .fontWeight(.semibold)
-                        }
-                    }
-                }
-                .presentationDetents([.medium, .large])
+                PromptEditorView(
+                    promptDraft: $promptDraft,
+                    onCancel: {
+                        isPromptEditorPresented = false
+                    },
+                    onSave: savePromptDraft
+                )
             }
     }
 
@@ -267,39 +226,6 @@ struct SettingsOverviewView: View {
         .formStyle(.grouped)
         .navigationTitle("密钥管理")
         .navigationBarTitleDisplayMode(.inline)
-    }
-
-    private func settingsNavigationRow<Destination: View>(
-        title: String,
-        subtitle: String,
-        systemImage: String,
-        tint: Color,
-        @ViewBuilder destination: () -> Destination
-    ) -> some View {
-        NavigationLink {
-            destination()
-        } label: {
-            HStack(spacing: 12) {
-                ZStack {
-                    RoundedRectangle(cornerRadius: 7, style: .continuous)
-                        .fill(tint)
-                    Image(systemName: systemImage)
-                        .font(.system(size: 15, weight: .semibold))
-                        .foregroundStyle(.white)
-                }
-                .frame(width: 30, height: 30)
-
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(title)
-                        .foregroundStyle(.primary)
-                    Text(subtitle)
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
-                        .lineLimit(1)
-                }
-            }
-            .padding(.vertical, 2)
-        }
     }
 
     private var modelSection: some View {
@@ -536,20 +462,6 @@ struct SettingsOverviewView: View {
         }
     }
 
-    private func validationStatusRow(iconName: String, color: Color, message: String) -> some View {
-        HStack(alignment: .top, spacing: 10) {
-            Image(systemName: iconName)
-                .foregroundStyle(color)
-                .frame(width: 20)
-
-            Text(message)
-                .font(.footnote)
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
-        }
-        .padding(.vertical, 2)
-    }
-
     private var activeModelSummary: String {
         guard let profile = activeLLMProfile else { return "未配置" }
         let model = profile.model.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -594,40 +506,6 @@ struct SettingsOverviewView: View {
 
     private var dataSettingsSummary: String {
         offlineFirst ? "优先本地处理" : "允许云端能力优先"
-    }
-
-    private func settingsTextField(
-        _ title: String,
-        text: Binding<String>,
-        placeholder: String = "",
-        keyboardType: UIKeyboardType = .default
-    ) -> some View {
-        HStack(spacing: 16) {
-            Text(title)
-                .foregroundStyle(.primary)
-
-            TextField(placeholder, text: text)
-                .keyboardType(keyboardType)
-                .multilineTextAlignment(.trailing)
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-        }
-    }
-
-    private func settingsSecureField(
-        _ title: String,
-        text: Binding<String>,
-        placeholder: String = ""
-    ) -> some View {
-        HStack(spacing: 16) {
-            Text(title)
-                .foregroundStyle(.primary)
-
-            SecureField(placeholder, text: text)
-                .multilineTextAlignment(.trailing)
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-        }
     }
 
     private var activeLLMProfile: LLMProfile? {
@@ -918,51 +796,4 @@ struct SettingsOverviewView: View {
         return "讯飞语音接入失败：\(error.localizedDescription)"
     }
 
-}
-
-struct CallLogTextView: View {
-    @State private var logText = ""
-    @State private var copiedLog = false
-
-    var body: some View {
-        ScrollView {
-            Text(logText)
-                .font(.system(.footnote, design: .monospaced))
-                .foregroundStyle(.primary)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(16)
-                .textSelection(.enabled)
-        }
-        .background(Color.white)
-        .navigationTitle("调用日志")
-        .navigationBarTitleDisplayMode(.inline)
-        .onAppear {
-            refresh()
-        }
-        .toolbar {
-            ToolbarItem(placement: .topBarTrailing) {
-                HStack {
-                    Button {
-                        copyLogText()
-                    } label: {
-                        Label(copiedLog ? "已复制" : "复制", systemImage: copiedLog ? "checkmark" : "doc.on.doc")
-                    }
-
-                    Button("刷新") {
-                        refresh()
-                    }
-                }
-            }
-        }
-    }
-
-    private func refresh() {
-        logText = CallLogStore.readToday()
-        copiedLog = false
-    }
-
-    private func copyLogText() {
-        UIPasteboard.general.string = logText
-        copiedLog = true
-    }
 }

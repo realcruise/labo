@@ -1,6 +1,6 @@
 # Labo Project State
 
-Last updated: 2026-06-09
+Last updated: 2026-06-22
 
 ## Current Goal
 
@@ -14,12 +14,20 @@ Build Labo, an iOS AI assistant app. The current app is a native SwiftUI impleme
 - Minimum iOS target: iOS 17.0
 - Main app entry: `Labo/LaboApp.swift`
 - Current main screen: `Labo/HomeView.swift`
+- Home shell components:
+  - top bar: `Labo/HomeTopBar.swift`
+  - welcome/recommendation prompt: `Labo/HomeWelcomePrompt.swift`
+  - simple placeholder content: `Labo/HomePlaceholderContent.swift`
 - Local model definitions: `Labo/Core/Models/LocalModels.swift`
 - App settings boundary: `Labo/App/AppSettings.swift`
 - AI client boundary: `Labo/Core/AI/AIClient.swift`
 - AI intent classification boundary: `Labo/Core/AI/AIIntentClassifier.swift`
 - Chat business flow boundary: `Labo/Features/Chat/ChatService.swift`
-- Chat UI components: `Labo/Features/Chat/ChatViews.swift`
+- Chat UI components:
+  - shared chat models/input/bubbles: `Labo/Features/Chat/ChatViews.swift`
+  - camera picker: `Labo/Features/Chat/CameraImagePicker.swift`
+  - web reference extraction and web view: `Labo/Features/Chat/ChatReferences.swift`
+  - history sidebar: `Labo/Features/Chat/HistorySidebar.swift`
 - Todo business rules boundary: `Labo/Features/Todo/TodoService.swift`
 - Todo UI components:
   - inbox screen: `Labo/Features/Todo/TodoInboxView.swift`
@@ -33,7 +41,11 @@ Build Labo, an iOS AI assistant app. The current app is a native SwiftUI impleme
   - calendar screen: `Labo/Features/Journal/DiaryCalendarView.swift`
   - editor sheet: `Labo/Features/Journal/DiaryEditorView.swift`
   - image components: `Labo/Features/Journal/DiaryImageViews.swift`
-- Settings UI components: `Labo/Features/Settings/SettingsViews.swift`
+- Settings UI components:
+  - settings overview and business actions: `Labo/Features/Settings/SettingsViews.swift`
+  - shared setting rows/fields: `Labo/Features/Settings/SettingsControls.swift`
+  - prompt editor sheet: `Labo/Features/Settings/PromptEditorView.swift`
+  - call log viewer: `Labo/Features/Settings/CallLogTextView.swift`
 - Chat attachment storage boundary: `Labo/Core/Storage/ChatAttachmentStore.swift`
 - Shared chat date formatting: `Labo/Core/Formatting/ChatDateFormatters.swift`
 - Shared UI utilities: `Labo/Core/UI/SharedUI.swift`
@@ -163,8 +175,9 @@ xcrun simctl launch 65E500E9-16FE-44B8-A474-E2433056008E com.labo.app
 - The chat area can temporarily view a selected historical day; tapping the Chat tab returns the view to today.
 - The chat view scrolls to the latest message when opened and when pending AI replies are replaced by final content, unless the user has manually dragged the message list during output.
 - Settings values are collected locally with `@AppStorage`; key names and normalization are centralized in `AppSettings`. Validation can test the configured model endpoint, and chat sending now reads provider, API key, model, Base URL, call Prompt, and reply locale through `LLMSettings`. Speech recognition reads only iFlytek cloud settings for personal use; secrets are still not stored in Keychain.
-- `HomeView.swift` is now the home shell and orchestration point. Journal, Todo, Settings, Chat UI components, date formatting, and shared UI helpers have been split into owned files.
-- Journal and Todo have been split further by screen/component. Settings and Chat UI remain the next reasonable split candidates if those areas grow.
+- `HomeView.swift` remains the home shell and orchestration point. Stable pure UI pieces have been split into `HomeTopBar`, `HomeWelcomePrompt`, and `HomePlaceholderContent`; deeper splits should first introduce clearer state boundaries.
+- Journal and Todo have been split by screen/component. Chat and Settings now also have smaller owned files for references, history, camera picker, shared controls, prompt editing, and call log viewing.
+- The workspace has been initialized as a Git repository with a clean baseline commit. Local `DerivedData` and Xcode user-state files are excluded from the tracked project.
 - Root-level Core files have been moved into owned folders: AI code under `Labo/Core/AI`, SwiftData models under `Labo/Core/Models`, and speech recognition under `Labo/Core/Speech`. Xcode groups now mirror the high-level `App/Core/Features` structure.
 
 ## Coordination Rule

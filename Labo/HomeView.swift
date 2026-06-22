@@ -4,12 +4,6 @@ import SwiftData
 import UIKit
 import UniformTypeIdentifiers
 
-private extension UIApplication {
-    func dismissKeyboard() {
-        sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
-    }
-}
-
 struct HomeView: View {
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.modelContext) private var modelContext
@@ -151,7 +145,9 @@ struct HomeView: View {
     private var pageContent: some View {
         VStack(spacing: 0) {
             if selectedTab == .chat {
-                topBar
+                HomeTopBar {
+                    isHistoryPresented = true
+                }
             }
 
             if selectedTab == .chat || selectedTab == .stats {
@@ -164,47 +160,6 @@ struct HomeView: View {
         }
     }
 
-    private var topBar: some View {
-        HStack {
-            Button {
-                isHistoryPresented = true
-            } label: {
-                SettingsGlyph()
-                    .frame(width: 18, height: 9)
-                    .contentShape(Rectangle())
-            }
-            .buttonStyle(.plain)
-            .accessibilityLabel("菜单")
-
-            Spacer()
-
-            Image("LaboLogo")
-                .resizable()
-                .scaledToFit()
-                .frame(width: 86, height: 36)
-                .accessibilityLabel("Labo")
-
-            Spacer()
-
-            NavigationLink {
-                SettingsOverviewView()
-            } label: {
-                Image("Avatar")
-                    .resizable()
-                    .scaledToFill()
-                    .frame(width: 25, height: 25)
-                    .clipShape(Circle())
-            }
-            .buttonStyle(.plain)
-            .accessibilityLabel("设置")
-        }
-        .padding(.horizontal, 16)
-        .padding(.top, 12)
-        .padding(.bottom, 12)
-        .background(Color.white.ignoresSafeArea(edges: .top))
-        .zIndex(1)
-    }
-
     private var mainContent: some View {
         Group {
             switch selectedTab {
@@ -215,7 +170,7 @@ struct HomeView: View {
             case .journal:
                 DiaryFeatureView(entries: diaryEntries)
             case .stats:
-                placeholderContent(title: "统计", subtitle: "看见节奏，而不是制造压力")
+                HomePlaceholderContent(title: "统计", subtitle: "看见节奏，而不是制造压力")
             }
         }
     }
@@ -225,7 +180,11 @@ struct HomeView: View {
             if shouldShowWelcome {
                 VStack {
                     Spacer(minLength: 0)
-                    welcomePrompt
+                    HomeWelcomePrompt(
+                        items: DailyFocusStore.loadItems(dailyFocusItemsJSON),
+                        isGeneratingDailyFocus: isGeneratingDailyFocus,
+                        onSelectPrompt: sendRecommendedPrompt
+                    )
                     Spacer(minLength: 0)
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -276,89 +235,6 @@ struct HomeView: View {
                 }
             }
         }
-    }
-
-    private var welcomePrompt: some View {
-        VStack(alignment: .leading, spacing: 0) {
-            Text("Hi，Cruise")
-                .font(.system(size: 28, weight: .semibold))
-                .foregroundStyle(.black)
-                .padding(.bottom, 12)
-
-            Text("今天发生了什么")
-                .font(.system(size: 14, weight: .medium))
-                .foregroundStyle(Color(hex: 0x6B6B6B))
-                .padding(.bottom, 30)
-
-            dailyFocusRecommendations
-                .padding(.horizontal, -6)
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-    }
-
-    private var dailyFocusRecommendations: some View {
-        let items = DailyFocusStore.loadItems(dailyFocusItemsJSON)
-
-        return VStack(alignment: .leading, spacing: 12) {
-            if items.isEmpty {
-                FlowLayout(horizontalSpacing: 13, verticalSpacing: 13) {
-                    TipButton(title: isGeneratingDailyFocus ? "正在生成今日关注" : "今天的重点是什么") {
-                        sendRecommendedPrompt("今天的重点是什么")
-                    }
-                    TipButton(title: "明天下午提醒我整理销售数据") {
-                        sendRecommendedPrompt("明天下午提醒我整理销售数据")
-                    }
-                    TipButton(title: "总结一下这张图片") {
-                        sendRecommendedPrompt("总结一下这张图片")
-                    }
-                }
-            } else {
-                VStack(alignment: .leading, spacing: 10) {
-                    Text("今日关注")
-                        .font(.system(size: 13, weight: .semibold))
-                        .foregroundStyle(Color(hex: 0x6B6B6B))
-
-                    ForEach(items) { item in
-                        Button {
-                            sendRecommendedPrompt(item.title)
-                        } label: {
-                            VStack(alignment: .leading, spacing: 4) {
-                                Text(item.title)
-                                    .font(.system(size: 14, weight: .medium))
-                                    .foregroundStyle(Color(hex: 0x2F2F2F))
-                                    .fixedSize(horizontal: false, vertical: true)
-
-                                if !item.reason.isEmpty {
-                                    Text(item.reason)
-                                        .font(.system(size: 12))
-                                        .foregroundStyle(Color(hex: 0x777777))
-                                        .fixedSize(horizontal: false, vertical: true)
-                                }
-                            }
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .padding(.horizontal, 14)
-                            .padding(.vertical, 12)
-                            .background(Color(hex: 0xF5F5F5), in: RoundedRectangle(cornerRadius: 8, style: .continuous))
-                        }
-                        .buttonStyle(.plain)
-                    }
-                }
-            }
-        }
-    }
-
-    private func placeholderContent(title: String, subtitle: String) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text(title)
-                .font(.system(size: 28, weight: .semibold))
-                .foregroundStyle(.black)
-
-            Text(subtitle)
-                .font(.system(size: 14, weight: .medium))
-                .foregroundStyle(Color(hex: 0x6B6B6B))
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.horizontal, 34)
     }
 
     private var bottomArea: some View {

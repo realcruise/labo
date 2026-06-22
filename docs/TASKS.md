@@ -1,6 +1,6 @@
 # Labo Tasks
 
-Last updated: 2026-06-03
+Last updated: 2026-06-22
 
 ## Status Legend
 
@@ -13,7 +13,7 @@ Last updated: 2026-06-03
 
 | ID | Status | Area | Task | File |
 | --- | --- | --- | --- | --- |
-| 001 | todo | Home | Split home shell into safer subviews when behavior work starts | `docs/tasks/001-home-shell-refactor.md` |
+| 001 | done | Home | Split home shell into safer subviews when behavior work starts | `docs/tasks/001-home-shell-refactor.md` |
 | 002 | done | Chat | Implement chat message list and send flow skeleton | `docs/tasks/002-chat-message-flow.md` |
 | 003 | todo | Core | Define shared app tab routing model | `docs/tasks/003-tab-routing.md` |
 | 004 | done | Todo | Build lightweight todo Inbox with local CRUD | `docs/tasks/004-todo-placeholder.md` |
@@ -37,4 +37,4 @@ Last updated: 2026-06-03
 
 Start with task 003 if you want bottom tabs to navigate between feature areas.
 
-Start with task 002 if you want the home input to become a real chat entry point first.
+Start with task 006 if you want the Stats tab to stop being a placeholder.

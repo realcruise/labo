@@ -1,7 +1,7 @@
 # 001 Home Shell Refactor
 
-Status: todo
-Owner chat: unassigned
+Status: done
+Owner chat: Codex
 Area: Home
 
 ## Goal
@@ -36,4 +36,13 @@ xcodebuild -project Labo.xcodeproj -scheme Labo -destination 'generic/platform=i
 
 ## Handoff Notes
 
-- Not started.
+- Completed 2026-06-22.
+- Extracted stable home UI components without changing behavior:
+  - `Labo/HomeTopBar.swift`
+  - `Labo/HomeWelcomePrompt.swift`
+  - `Labo/HomePlaceholderContent.swift`
+  - `Labo/Core/UI/KeyboardDismissal.swift`
+- `HomeView.swift` still owns state, SwiftData queries, chat orchestration, speech flow, and daily focus generation. Further reduction should happen with a dedicated state/view-model boundary rather than moving private state through many bindings.
+- Verified with:
+  - `xcodebuild -project Labo.xcodeproj -scheme Labo -destination 'generic/platform=iOS Simulator' build`
+  - `xcodebuild -project Labo.xcodeproj -scheme Labo -destination 'platform=iOS Simulator,name=iPhone 17' test`

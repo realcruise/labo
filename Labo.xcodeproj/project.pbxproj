@@ -37,6 +37,17 @@
 		0A0000012C00202300000001 /* ImageProcessing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102600000001 /* ImageProcessing.swift */; };
 		0A0000012C00202400000001 /* ChatTextFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102700000001 /* ChatTextFormatter.swift */; };
 		0A0000012C00202500000001 /* AssistantTextFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102800000001 /* AssistantTextFormatterTests.swift */; };
+		0A0000012C00202600000001 /* AppTab.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102A00000001 /* AppTab.swift */; };
+		0A0000012C00202700000001 /* CameraImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102B00000001 /* CameraImagePicker.swift */; };
+		0A0000012C00202800000001 /* ChatReferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102C00000001 /* ChatReferences.swift */; };
+		0A0000012C00202900000001 /* HistorySidebar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102D00000001 /* HistorySidebar.swift */; };
+		0A0000012C00202A00000001 /* SettingsControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102E00000001 /* SettingsControls.swift */; };
+		0A0000012C00202B00000001 /* PromptEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00102F00000001 /* PromptEditorView.swift */; };
+		0A0000012C00202C00000001 /* CallLogTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00103000000001 /* CallLogTextView.swift */; };
+		0A0000012C00202D00000001 /* KeyboardDismissal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00103100000001 /* KeyboardDismissal.swift */; };
+		0A0000012C00202E00000001 /* HomeTopBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00103200000001 /* HomeTopBar.swift */; };
+		0A0000012C00202F00000001 /* HomeWelcomePrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00103300000001 /* HomeWelcomePrompt.swift */; };
+		0A0000012C00203000000001 /* HomePlaceholderContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0000012C00103400000001 /* HomePlaceholderContent.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -83,6 +94,17 @@
 		0A0000012C00102700000001 /* ChatTextFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/Formatting/ChatTextFormatter.swift; sourceTree = "<group>"; };
 		0A0000012C00102800000001 /* AssistantTextFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssistantTextFormatterTests.swift; sourceTree = "<group>"; };
 		0A0000012C00102900000001 /* LaboTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LaboTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0A0000012C00102A00000001 /* AppTab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/UI/AppTab.swift; sourceTree = "<group>"; };
+		0A0000012C00102B00000001 /* CameraImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Chat/CameraImagePicker.swift; sourceTree = "<group>"; };
+		0A0000012C00102C00000001 /* ChatReferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Chat/ChatReferences.swift; sourceTree = "<group>"; };
+		0A0000012C00102D00000001 /* HistorySidebar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Chat/HistorySidebar.swift; sourceTree = "<group>"; };
+		0A0000012C00102E00000001 /* SettingsControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Settings/SettingsControls.swift; sourceTree = "<group>"; };
+		0A0000012C00102F00000001 /* PromptEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Settings/PromptEditorView.swift; sourceTree = "<group>"; };
+		0A0000012C00103000000001 /* CallLogTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Settings/CallLogTextView.swift; sourceTree = "<group>"; };
+		0A0000012C00103100000001 /* KeyboardDismissal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/UI/KeyboardDismissal.swift; sourceTree = "<group>"; };
+		0A0000012C00103200000001 /* HomeTopBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeTopBar.swift; sourceTree = "<group>"; };
+		0A0000012C00103300000001 /* HomeWelcomePrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWelcomePrompt.swift; sourceTree = "<group>"; };
+		0A0000012C00103400000001 /* HomePlaceholderContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePlaceholderContent.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -117,6 +139,9 @@
 			children = (
 				0A0000012C00100100000001 /* LaboApp.swift */,
 				0A0000012C00100200000001 /* HomeView.swift */,
+				0A0000012C00103200000001 /* HomeTopBar.swift */,
+				0A0000012C00103300000001 /* HomeWelcomePrompt.swift */,
+				0A0000012C00103400000001 /* HomePlaceholderContent.swift */,
 				0A0000012C00401000000001 /* App */,
 				0A0000012C00401100000001 /* Core */,
 				0A0000012C00401800000001 /* Features */,
@@ -196,6 +221,8 @@
 			isa = PBXGroup;
 			children = (
 				0A0000012C00101A00000001 /* SharedUI.swift */,
+				0A0000012C00102A00000001 /* AppTab.swift */,
+				0A0000012C00103100000001 /* KeyboardDismissal.swift */,
 			);
 			name = UI;
 			sourceTree = "<group>";
@@ -216,6 +243,9 @@
 			children = (
 				0A0000012C00101400000001 /* ChatService.swift */,
 				0A0000012C00101800000001 /* ChatViews.swift */,
+				0A0000012C00102B00000001 /* CameraImagePicker.swift */,
+				0A0000012C00102C00000001 /* ChatReferences.swift */,
+				0A0000012C00102D00000001 /* HistorySidebar.swift */,
 			);
 			name = Chat;
 			sourceTree = "<group>";
@@ -237,6 +267,9 @@
 			isa = PBXGroup;
 			children = (
 				0A0000012C00101700000001 /* SettingsViews.swift */,
+				0A0000012C00102E00000001 /* SettingsControls.swift */,
+				0A0000012C00102F00000001 /* PromptEditorView.swift */,
+				0A0000012C00103000000001 /* CallLogTextView.swift */,
 			);
 			name = Settings;
 			sourceTree = "<group>";
@@ -373,6 +406,9 @@
 			files = (
 				0A0000012C00200100000001 /* LaboApp.swift in Sources */,
 				0A0000012C00200200000001 /* HomeView.swift in Sources */,
+				0A0000012C00202E00000001 /* HomeTopBar.swift in Sources */,
+				0A0000012C00202F00000001 /* HomeWelcomePrompt.swift in Sources */,
+				0A0000012C00203000000001 /* HomePlaceholderContent.swift in Sources */,
 				0A0000012C00200500000001 /* LocalModels.swift in Sources */,
 				0A0000012C00200600000001 /* AIClient.swift in Sources */,
 				0A0000012C00200700000001 /* XFYunSpeechRecognizer.swift in Sources */,
@@ -382,10 +418,18 @@
 				0A0000012C00201000000001 /* TodoService.swift in Sources */,
 				0A0000012C00201100000001 /* ChatService.swift in Sources */,
 				0A0000012C00201400000001 /* SettingsViews.swift in Sources */,
+				0A0000012C00202A00000001 /* SettingsControls.swift in Sources */,
+				0A0000012C00202B00000001 /* PromptEditorView.swift in Sources */,
+				0A0000012C00202C00000001 /* CallLogTextView.swift in Sources */,
 				0A0000012C00201500000001 /* ChatViews.swift in Sources */,
+				0A0000012C00202700000001 /* CameraImagePicker.swift in Sources */,
+				0A0000012C00202800000001 /* ChatReferences.swift in Sources */,
+				0A0000012C00202900000001 /* HistorySidebar.swift in Sources */,
 				0A0000012C00201600000001 /* ChatDateFormatters.swift in Sources */,
 				0A0000012C00202400000001 /* ChatTextFormatter.swift in Sources */,
 				0A0000012C00201700000001 /* SharedUI.swift in Sources */,
+				0A0000012C00202600000001 /* AppTab.swift in Sources */,
+				0A0000012C00202D00000001 /* KeyboardDismissal.swift in Sources */,
 				0A0000012C00201800000001 /* DiaryStore.swift in Sources */,
 				0A0000012C00201900000001 /* DiaryFeatureView.swift in Sources */,
 				0A0000012C00201A00000001 /* DiaryListView.swift in Sources */,
