@@ -1,0 +1,21 @@
+<view class="page">
+  <view class="top-bar">
+    <view class="screen-title">待办</view>
+    <button class="secondary-button" bindtap="createTodo">新增</button>
+  </view>
+
+  <view class="quick-add">
+    <input class="field quick-input" value="{{draft}}" bindinput="onInput" confirm-type="done" bindconfirm="createTodo" placeholder="添加一个待办" />
+  </view>
+
+  <view wx:if="{{todos.length === 0}}" class="empty">暂无待办</view>
+
+  <view wx:for="{{todos}}" wx:key="id" class="todo-item">
+    <checkbox checked="{{item.isCompleted}}" bindtap="toggleTodo" data-id="{{item.id}}" />
+    <view class="todo-main">
+      <input class="todo-title {{item.isCompleted ? 'done' : ''}}" value="{{item.title}}" data-id="{{item.id}}" bindblur="updateTitle" />
+      <input class="todo-note" value="{{item.note}}" data-id="{{item.id}}" bindblur="updateNote" placeholder="补充说明" />
+    </view>
+    <button class="delete-button" bindtap="deleteTodo" data-id="{{item.id}}">删除</button>
+  </view>
+</view>

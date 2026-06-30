@@ -1,0 +1,32 @@
+<view class="page chat-page">
+  <view class="top-bar">
+    <button class="icon-button" bindtap="openHistory" aria-label="历史">☰</button>
+    <view class="screen-title">Labo</view>
+    <button class="avatar-button" bindtap="openSettings" aria-label="设置">我</button>
+  </view>
+
+  <view wx:if="{{showWelcome}}" class="welcome">
+    <view class="welcome-title">今天发生了什么</view>
+    <view class="welcome-subtitle">可以直接记录、提问，或创建待办。</view>
+    <view class="chips">
+      <button wx:for="{{prompts}}" wx:key="*this" class="chip" bindtap="sendPrompt" data-text="{{item}}">{{item}}</button>
+    </view>
+  </view>
+
+  <scroll-view wx:else scroll-y class="message-list" scroll-into-view="{{lastMessageId}}">
+    <view wx:for="{{messages}}" wx:key="id" id="{{item.id}}" class="message-row {{item.role === 'user' ? 'message-row-user' : ''}}">
+      <view class="bubble {{item.role === 'user' ? 'bubble-user' : 'bubble-ai'}}">
+        <text>{{item.content}}</text>
+        <view class="message-time">{{item.time}}</view>
+      </view>
+    </view>
+  </scroll-view>
+
+  <view class="input-area">
+    <view wx:if="{{settings.chatShowInputHints}}" class="input-hint">{{isSending ? '正在生成回复...' : '本地优先保存，对话可配置 OpenAI 兼容接口'}}</view>
+    <view class="input-row">
+      <input class="chat-input" value="{{draft}}" bindinput="onInput" confirm-type="send" bindconfirm="sendCurrent" placeholder="今天发生了什么" />
+      <button class="send-button" loading="{{isSending}}" disabled="{{isSending}}" bindtap="sendCurrent">发送</button>
+    </view>
+  </view>
+</view>

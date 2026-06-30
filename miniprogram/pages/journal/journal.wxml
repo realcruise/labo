@@ -1,0 +1,26 @@
+<view class="page">
+  <view class="top-bar">
+    <view class="screen-title">日记</view>
+    <button class="secondary-button" bindtap="startCreate">写一篇</button>
+  </view>
+
+  <view wx:if="{{isEditing}}" class="editor">
+    <input class="field" value="{{editor.title}}" bindinput="onTitleInput" placeholder="标题" />
+    <textarea class="field textarea-field" value="{{editor.content}}" bindinput="onContentInput" placeholder="写下今天的记录" />
+    <view class="editor-actions">
+      <button class="secondary-button" bindtap="cancelEdit">取消</button>
+      <button class="primary-button" bindtap="saveEntry">保存</button>
+    </view>
+  </view>
+
+  <view wx:if="{{entries.length === 0}}" class="empty">暂无日记</view>
+
+  <view wx:for="{{entries}}" wx:key="id" class="entry-card">
+    <view bindtap="editEntry" data-id="{{item.id}}">
+      <view class="entry-title">{{item.title}}</view>
+      <view class="entry-content">{{item.content}}</view>
+      <view class="entry-date">{{item.date}}</view>
+    </view>
+    <button class="entry-delete" bindtap="deleteEntry" data-id="{{item.id}}">删除</button>
+  </view>
+</view>

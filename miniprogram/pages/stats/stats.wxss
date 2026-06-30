@@ -1,0 +1,50 @@
+.subtitle {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+}
+
+.stat-grid {
+  margin-top: 34rpx;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18rpx;
+}
+
+.stat-card {
+  min-height: 150rpx;
+  padding: 26rpx;
+  border-radius: 16rpx;
+  background: #f8f8f8;
+  box-sizing: border-box;
+}
+
+.stat-value {
+  font-size: 46rpx;
+  font-weight: 800;
+  color: #202020;
+}
+
+.stat-label {
+  margin-top: 10rpx;
+  color: #777777;
+  font-size: 24rpx;
+}
+
+.recent-card {
+  margin-top: 28rpx;
+}
+
+.recent-title {
+  margin-bottom: 18rpx;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.recent-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 20rpx;
+  padding: 16rpx 0;
+  border-top: 1rpx solid #eeeeee;
+  font-size: 25rpx;
+}

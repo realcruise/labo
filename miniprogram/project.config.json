@@ -1,0 +1,14 @@
+{
+  "description": "Labo 微信小程序版本",
+  "appid": "touristappid",
+  "projectname": "Labo Mini Program",
+  "miniprogramRoot": "./",
+  "compileType": "miniprogram",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  }
+}

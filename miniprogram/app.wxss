@@ -1,0 +1,103 @@
+page {
+  min-height: 100%;
+  background: #ffffff;
+  color: #1f1f1f;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-size: 28rpx;
+}
+
+button {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  line-height: inherit;
+}
+
+button::after {
+  border: 0;
+}
+
+.page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 28rpx 30rpx 44rpx;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72rpx;
+}
+
+.icon-button {
+  width: 68rpx;
+  height: 68rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 34rpx;
+  color: #404040;
+}
+
+.screen-title {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #202020;
+}
+
+.muted {
+  color: #8a8a8a;
+}
+
+.empty {
+  padding: 120rpx 36rpx;
+  text-align: center;
+  color: #999999;
+}
+
+.primary-button {
+  height: 76rpx;
+  padding: 0 28rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 38rpx;
+  background: #202020;
+  color: #ffffff;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+
+.secondary-button {
+  height: 68rpx;
+  padding: 0 24rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 34rpx;
+  background: #f3f3f3;
+  color: #404040;
+  font-size: 26rpx;
+}
+
+.field {
+  min-height: 76rpx;
+  box-sizing: border-box;
+  padding: 20rpx 24rpx;
+  border-radius: 24rpx;
+  background: #f7f7f7;
+  color: #202020;
+}
+
+.textarea-field {
+  min-height: 180rpx;
+  width: 100%;
+}
+
+.card {
+  border-radius: 16rpx;
+  background: #f8f8f8;
+  padding: 24rpx;
+  box-sizing: border-box;
+}

@@ -14,6 +14,7 @@ Build Labo, an iOS AI assistant app. The current app is a native SwiftUI impleme
 - Minimum iOS target: iOS 17.0
 - Main app entry: `Labo/LaboApp.swift`
 - Current main screen: `Labo/HomeView.swift`
+- WeChat Mini Program entry: `miniprogram/app.json`
 - Home shell components:
   - top bar: `Labo/HomeTopBar.swift`
   - welcome/recommendation prompt: `Labo/HomeWelcomePrompt.swift`
@@ -57,6 +58,7 @@ Build Labo, an iOS AI assistant app. The current app is a native SwiftUI impleme
 ## Implemented
 
 - Native SwiftUI app scaffold.
+- Native WeChat Mini Program scaffold under `miniprogram/` with chat, todo, journal, stats, settings, local storage, and OpenAI-compatible chat completion boundary.
 - Home screen with:
   - top bar with left menu glyph, title, and tappable avatar settings entry
   - left menu glyph opening a history conversation drawer
@@ -158,6 +160,19 @@ Install and launch on that simulator:
 ```bash
 xcrun simctl install 65E500E9-16FE-44B8-A474-E2433056008E /tmp/LaboDerived/Build/Products/Debug-iphonesimulator/Labo.app
 xcrun simctl launch 65E500E9-16FE-44B8-A474-E2433056008E com.labo.app
+```
+
+Open the WeChat Mini Program:
+
+```text
+Import /Users/cruise/FunnyThings/Labo/miniprogram in WeChat DevTools.
+```
+
+Static-check Mini Program JavaScript and JSON:
+
+```bash
+find miniprogram -name '*.js' -print -exec node --check {} \;
+find miniprogram -name '*.json' -print -exec node -e "JSON.parse(require('fs').readFileSync(process.argv[1],'utf8'))" {} \;
 ```
 
 ## Open Decisions

@@ -1,0 +1,56 @@
+.editor {
+  margin-top: 24rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+
+.editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 18rpx;
+}
+
+.entry-card {
+  position: relative;
+  margin-top: 24rpx;
+  padding: 26rpx;
+  border-radius: 16rpx;
+  background: #f8f8f8;
+}
+
+.entry-title {
+  padding-right: 92rpx;
+  color: #202020;
+  font-size: 31rpx;
+  font-weight: 700;
+}
+
+.entry-content {
+  margin-top: 12rpx;
+  color: #555555;
+  font-size: 26rpx;
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.entry-date {
+  margin-top: 16rpx;
+  color: #9a9a9a;
+  font-size: 22rpx;
+}
+
+.entry-delete {
+  position: absolute;
+  right: 20rpx;
+  top: 20rpx;
+  width: 76rpx;
+  height: 48rpx;
+  border-radius: 24rpx;
+  background: #eeeeee;
+  color: #777777;
+  font-size: 22rpx;
+}

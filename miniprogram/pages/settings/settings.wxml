@@ -1,0 +1,36 @@
+<view class="page">
+  <view class="screen-title">设置</view>
+
+  <view class="form">
+    <view class="label">模型服务商</view>
+    <input class="field" value="{{settings.llmProvider}}" data-key="llmProvider" bindinput="onFieldInput" />
+
+    <view class="label">Base URL</view>
+    <input class="field" value="{{settings.llmBaseURL}}" data-key="llmBaseURL" bindinput="onFieldInput" placeholder="https://api.openai.com" />
+
+    <view class="label">模型</view>
+    <input class="field" value="{{settings.llmModel}}" data-key="llmModel" bindinput="onFieldInput" placeholder="gpt-4.1-mini" />
+
+    <view class="label">API Key</view>
+    <input class="field" value="{{settings.llmAPIKey}}" data-key="llmAPIKey" bindinput="onFieldInput" password placeholder="仅保存在本机微信存储" />
+
+    <view class="label">调用 Prompt</view>
+    <textarea class="field textarea-field" value="{{settings.llmPrompt}}" data-key="llmPrompt" bindinput="onFieldInput" />
+
+    <view class="switch-row">
+      <view>
+        <view class="switch-title">显示输入提示</view>
+        <view class="muted">控制聊天输入框上方状态文本</view>
+      </view>
+      <switch checked="{{settings.chatShowInputHints}}" bindchange="onSwitchChange" />
+    </view>
+
+    <view class="label">个人资料</view>
+    <textarea class="field textarea-field" value="{{settings.personalProfile}}" data-key="personalProfile" bindinput="onFieldInput" />
+
+    <view class="label">长期目标</view>
+    <textarea class="field textarea-field" value="{{settings.personalLongTermGoals}}" data-key="personalLongTermGoals" bindinput="onFieldInput" />
+  </view>
+
+  <button class="primary-button save-button" bindtap="save">保存</button>
+</view>

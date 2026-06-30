@@ -1,0 +1,32 @@
+.form {
+  margin-top: 28rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.label {
+  margin-top: 10rpx;
+  color: #777777;
+  font-size: 24rpx;
+}
+
+.switch-row {
+  margin-top: 12rpx;
+  padding: 22rpx 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1rpx solid #eeeeee;
+  border-bottom: 1rpx solid #eeeeee;
+}
+
+.switch-title {
+  color: #202020;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+
+.save-button {
+  margin-top: 32rpx;
+}
